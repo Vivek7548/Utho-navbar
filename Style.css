@@ -1,0 +1,374 @@
+body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    background: #fff;
+    color: #232b36;
+}
+
+
+/* Top Info Bar */
+
+.top-info-bar {
+    background: #f6f8fa;
+    padding: 8px 32px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.top-info-bar .phone img {
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+.top-info-bar .certified {
+    margin-left: 24px;
+    color: #232b36;
+}
+
+.top-info-bar .hiring-btn {
+    background: #eaf0fa;
+    color: #232b36;
+    border: none;
+    border-radius: 6px;
+    padding: 4px 16px;
+    margin-left: 24px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.top-info-bar .right-links {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.top-info-bar .right-links a {
+    color: #232b36;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.top-info-bar .currency-btn {
+    background: #eaf0fa;
+    border: none;
+    border-radius: 6px;
+    padding: 4px 16px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.top-info-bar .arrow {
+    font-size: 12px;
+    margin-left: 4px;
+}
+
+
+/* Navbar */
+
+.navbar {
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 32px;
+    position: relative;
+    box-shadow: 0 1px 0 #eaf0fa;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 99%;
+    height: 60px;
+}
+
+.logo span {
+    font-size: 40px;
+    font-weight: 700;
+    color: #232b36;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    font-size: 20px;
+    color: #232b36;
+    cursor: pointer;
+    position: relative;
+    padding: 4px 0;
+    transition: color 0.2s;
+}
+
+.nav-links li:hover {
+    color: #4e5a6e;
+}
+
+.nav-links .arrow {
+    font-size: 14px;
+    margin-left: 6px;
+}
+
+.signup-btn {
+    background: #23345d;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 32px;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-left: 32px;
+    transition: background 0.2s;
+}
+
+.signup-btn:hover {
+    background: #1a2742;
+}
+
+
+/* Hamburger */
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: #f6f8fa;
+    border: 1px solid #eaf0fa;
+    border-radius: 8px;
+    width: 48px;
+    height: 48px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-left: 16px;
+}
+
+.hamburger span {
+    display: block;
+    width: 24px;
+    height: 3px;
+    background: #232b36;
+    border-radius: 2px;
+}
+
+
+/* Mobile Menu */
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #fff;
+    z-index: 1000;
+    transform: translateX(100%);
+    transition: transform 0.3s;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    overflow-y: auto;
+}
+
+.mobile-menu.open {
+    transform: translateX(0);
+}
+
+.mobile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px 24px 24px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.mobile-header .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.mobile-header .logo img {
+    width: 28px;
+    height: 28px;
+}
+
+.mobile-header .logo span {
+    font-size: 22px;
+    font-weight: 600;
+    color: #23345d;
+}
+
+.close-btn {
+    background: #f6f8fa;
+    border: 1px solid #eaf0fa;
+    border-radius: 6px;
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+    color: #232b36;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.close-btn:hover {
+    background: #eaf0fa;
+}
+
+.mobile-menu ul {
+    list-style: none;
+    padding: 20px 24px;
+    margin: 0;
+    flex: 1;
+    min-height: 0;
+}
+
+.mobile-menu ul li {
+    font-size: 16px;
+    color: #232b36;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    padding: 6px 0;
+    transition: color 0.2s;
+}
+
+.mobile-menu ul li:hover {
+    color: #4e5a6e;
+}
+
+.mobile-menu ul li .arrow {
+    font-size: 10px;
+    color: #6b7280;
+}
+
+.mobile-menu .mobile-signup {
+    background: #23345d;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 20px 24px 24px 24px;
+    transition: background 0.2s;
+    width: calc(100% - 48px);
+    flex-shrink: 0;
+}
+
+.mobile-menu .mobile-signup:hover {
+    background: #1a2742;
+}
+
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+    .navbar {
+        padding: 18px 16px;
+    }
+    .top-info-bar {
+        padding: 8px 16px;
+        font-size: 15px;
+    }
+    .logo img {
+        width: 99%;
+        height: 48px;
+    }
+    .logo span {
+        font-size: 32px;
+    }
+    .nav-links li {
+        font-size: 18px;
+    }
+    .signup-btn {
+        font-size: 18px;
+        padding: 10px 24px;
+    }
+}
+
+@media (max-width: 900px) {
+    .nav-links,
+    .signup-btn {
+        display: none;
+    }
+    .hamburger {
+        display: flex;
+    }
+    .navbar {
+        padding: 16px 12px;
+    }
+    .logo img {
+        width: 99%;
+        height: 40px;
+    }
+    .logo span {
+        font-size: 24px;
+    }
+    .top-info-bar {
+        display: none !important;
+    }
+    .top-info-bar .right-links {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .top-info-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        font-size: 12px;
+        padding: 6px 4px;
+    }
+    .navbar {
+        padding: 10px 4px;
+    }
+    .logo img {
+        width: 99%;
+        height: 32px;
+    }
+    .logo span {
+        font-size: 18px;
+    }
+    .mobile-header .logo img {
+        width: 24px;
+        height: 24px;
+    }
+    .mobile-header .logo span {
+        font-size: 18px;
+    }
+    .mobile-menu ul li {
+        font-size: 14px;
+        margin-bottom: 14px;
+    }
+    .mobile-menu .mobile-signup {
+        font-size: 13px;
+        padding: 10px 20px;
+        margin: 16px 20px 20px 20px;
+        width: calc(100% - 40px);
+        flex-shrink: 0;
+    }
+}
